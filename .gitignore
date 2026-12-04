@@ -1,0 +1,23 @@
+# Hemmeligheter og lokal tilstand (inneholder API-nøkkel / GitHub-token, stier og skannede dokumenter)
+config.json
+cache.json
+checks.json
+projects.json
+
+# Kopier av andre GitHub-repoer hentet av appen
+.github_kopier/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Eget prosjekt med egen .git (eksempelprosjekt)
+samples/kunde_app/
